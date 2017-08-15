@@ -1,1 +1,1 @@
-- [postgis-2.3.3中文手册的翻译](https://github.com/postgres-cn/postgisdoc/wiki/postgis-2.3)
+- [postgis-2.3.3中文手册的翻译](https://github.com/postgres-cn/postgisdoc/wiki/postgis2.3.3)
