@@ -18,7 +18,7 @@ postgis 2.3.3中文手册基于postgis 2.3.3源码中的日文版po文件进行�
     - 修改本wiki文件，将翻译完的po文件的“处理状态”为“完成”
 
 ## 3. HTML预览   
-PR被提交后，会在10分钟内被后台脚本编译成html，可以从[postgis-2.3.3中文手册(翻译中)](http://postgres.cn/docs/9.6/postgis-2.3)或者[postgis-2.3.3中文手册(单一html)](http://www.postgres.cn/docs/postgis-2.3/postgis-cn.html)访问。如果编译失败，可以查看[build.log](http://postgres.cn/docs/9.6/postgis-2.3/build.log)找到详细错误信息。
+PR被提交后，会在10分钟内被后台脚本编译成html，可以从[postgis-2.3.3中文手册(翻译中)](http://postgres.cn/docs/postgis-2.3)或者[postgis-2.3.3中文手册(单一html)](http://www.postgres.cn/docs/postgis-2.3/postgis-cn.html)访问。如果编译失败，可以查看[build.log](http://postgres.cn/docs/postgis-2.3/build.log)找到详细错误信息。
 
 也可以参照[README.md](https://github.com/postgres-cn/postgisdoc/blob/master/README.md)在本地创建文档编译环境
 
